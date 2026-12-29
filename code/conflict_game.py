@@ -1,4 +1,4 @@
-"""Analytic conflict game for bottleneck passage (Methods, 'Local game').
+"""Analytic conflict game for bottleneck passage (Methods, 'Conflict game').
 
 k claimants target one free cell; each pushes with probability s (focal: s').
 Outcomes: a lone pusher advances; if nobody pushes one claimant advances with probability 1-h;

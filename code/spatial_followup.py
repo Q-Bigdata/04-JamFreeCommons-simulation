@@ -1,4 +1,4 @@
-"""Follow-up runs and analyses for the trajectory-level analysis (Methods, 'Selection in the automaton').
+"""Follow-up runs and analyses for the trajectory-level analysis (Methods, 'Trajectory-level selection analysis').
 
 Needs the CSVs of spatial_invasion.py and spatial_analysis.py. Writes to OUT:
   S3_throughput_at_singular.csv  throughput simulated at the singular strategy s**(a, b/c), w = 1, N = 160
